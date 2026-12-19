@@ -1,0 +1,3 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class dev.vitals.**$$serializer { *; }
+-keepclassmembers class dev.vitals.** { *** Companion; }
